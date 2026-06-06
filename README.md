@@ -42,7 +42,7 @@ The application is configured using environment variables. A template file `.env
 
 | Variable | Description | Default |
 | :--- | :--- | :--- |
-| `PORT` | API Server listening port | `3000` |
+| `PORT` | API Server listening port | `3001` |
 | `MONGO_URI` | MongoDB Connection URI | `mongodb://localhost:27017/activitydb` |
 | `RABBITMQ_URL` | RabbitMQ connection url | `amqp://localhost` |
 | `RABBITMQ_QUEUE` | Queue name for events | `activity_queue` |
